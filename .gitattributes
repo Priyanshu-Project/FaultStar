@@ -1,1 +1,4 @@
-* text=auto
+*.svg binary
+*.jpg binary
+*.jpeg binary
+*.png binary
