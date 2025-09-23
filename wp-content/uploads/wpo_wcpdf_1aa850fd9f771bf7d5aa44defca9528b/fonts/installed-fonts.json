@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/OpenSans-Normal",
+        "bold": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/OpenSans-Bold",
+        "italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/OpenSans-Italic",
+        "bold_italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/Segoe-Normal",
+        "bold": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/Segoe-Bold",
+        "italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/Segoe-Italic",
+        "bold_italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/RobotoSlab-Normal",
+        "bold": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/RobotoSlab-Bold",
+        "italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/currencies",
+        "bold": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/currencies",
+        "italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/currencies",
+        "bold_italic": "\/home\/sites\/14b\/8\/815c7f5c73\/public_html\/wp-content\/uploads\/wpo_wcpdf_1aa850fd9f771bf7d5aa44defca9528b\/fonts\/currencies"
+    }
+}

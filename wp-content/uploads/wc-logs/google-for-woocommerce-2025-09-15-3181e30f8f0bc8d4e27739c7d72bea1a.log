@@ -1,0 +1,29 @@
+2025-09-15T03:04:52+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1185): ["Home Decor > Desk Organizer","Home Decor"].
+2025-09-15T03:04:52+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1191): ["Home Decor > Desk Organizer","Home Decor"].
+2025-09-15T03:04:52+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1194): ["Home Decor > Desk Organizer","Home Decor"].
+2025-09-15T03:04:52+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1197): ["Home Decor > Desk Organizer","Home Decor"].
+2025-09-15T03:04:52+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1200): ["Home Decor > Desk Organizer","Home Decor"].
+2025-09-15T03:04:54+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\ProductSyncer::update_by_batch_requests Submitted 5 products:
+[{"woocommerce_id":1185,"google_id":"online:en:IN:gla_1185"},{"woocommerce_id":1191,"google_id":"online:en:IN:gla_1191"},{"woocommerce_id":1194,"google_id":"online:en:IN:gla_1194"},{"woocommerce_id":1197,"google_id":"online:en:IN:gla_1197"},{"woocommerce_id":1200,"google_id":"online:en:IN:gla_1200"}]
+2025-09-15T12:33:24+00:00 ERROR Automattic\WooCommerce\GoogleListingsAndAds\API\Google\MerchantPriceBenchmarks::get_price_comparisons_data {
+  "error": {
+    "code": 400,
+    "message": "Market Insights is not enabled for account 5573349566.",
+    "errors": [
+      {
+        "message": "Market Insights is not enabled for account 5573349566.",
+        "domain": "global",
+        "reason": "failedPrecondition"
+      }
+    ],
+    "status": "FAILED_PRECONDITION",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "conditionNotMet",
+        "domain": "global"
+      }
+    ]
+  }
+}
+2025-09-15T12:33:24+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\MerchantCenter\PriceBenchmarks::update_price_benchmarks Unable to retrieve price benchmark data

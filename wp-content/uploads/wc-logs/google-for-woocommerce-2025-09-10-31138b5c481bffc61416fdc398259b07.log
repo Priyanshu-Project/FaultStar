@@ -1,0 +1,60 @@
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 972): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 991): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 997): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1024): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1025): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1026): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1027): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1028): ["Home Decor","Home Decor > Lights"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1116): ["Home Decor","Home Decor > Scented candles"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1120): ["Home Decor","Home Decor > Scented candles"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1122): ["Home Decor","Home Decor > Scented candles"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1124): ["Home Decor","Home Decor > Scented candles"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1131): ["Home Decor","Home Decor > Scented candles"].
+2025-09-10T03:17:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 1134): ["Home Decor","Home Decor > Scented candles"].
+2025-09-10T03:17:06+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\ProductSyncer::update_by_batch_requests Submitted 14 products:
+[{"woocommerce_id":972,"google_id":"online:en:IN:gla_972"},{"woocommerce_id":991,"google_id":"online:en:IN:gla_991"},{"woocommerce_id":997,"google_id":"online:en:IN:gla_997"},{"woocommerce_id":1024,"google_id":"online:en:IN:gla_1024"},{"woocommerce_id":1025,"google_id":"online:en:IN:gla_1025"},{"woocommerce_id":1026,"google_id":"online:en:IN:gla_1026"},{"woocommerce_id":1027,"google_id":"online:en:IN:gla_1027"},{"woocommerce_id":1028,"google_id":"online:en:IN:gla_1028"},{"woocommerce_id":1116,"google_id":"online:en:IN:gla_1116"},{"woocommerce_id":1120,"google_id":"online:en:IN:gla_1120"},{"woocommerce_id":1122,"google_id":"online:en:IN:gla_1122"},{"woocommerce_id":1124,"google_id":"online:en:IN:gla_1124"},{"woocommerce_id":1131,"google_id":"online:en:IN:gla_1131"},{"woocommerce_id":1134,"google_id":"online:en:IN:gla_1134"}]
+2025-09-10T04:52:03+00:00 ERROR Automattic\WooCommerce\GoogleListingsAndAds\API\Google\MerchantPriceBenchmarks::get_price_comparisons_data {
+  "error": {
+    "code": 400,
+    "message": "Market Insights is not enabled for account 5573349566.",
+    "errors": [
+      {
+        "message": "Market Insights is not enabled for account 5573349566.",
+        "domain": "global",
+        "reason": "failedPrecondition"
+      }
+    ],
+    "status": "FAILED_PRECONDITION",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "conditionNotMet",
+        "domain": "global"
+      }
+    ]
+  }
+}
+2025-09-10T04:52:03+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\MerchantCenter\PriceBenchmarks::update_price_benchmarks Unable to retrieve price benchmark data
+2025-09-10T17:48:28+00:00 ERROR Automattic\WooCommerce\GoogleListingsAndAds\API\Google\MerchantPriceBenchmarks::get_price_comparisons_data {
+  "error": {
+    "code": 400,
+    "message": "Market Insights is not enabled for account 5573349566.",
+    "errors": [
+      {
+        "message": "Market Insights is not enabled for account 5573349566.",
+        "domain": "global",
+        "reason": "failedPrecondition"
+      }
+    ],
+    "status": "FAILED_PRECONDITION",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "conditionNotMet",
+        "domain": "global"
+      }
+    ]
+  }
+}
+2025-09-10T17:48:28+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\MerchantCenter\PriceBenchmarks::update_price_benchmarks Unable to retrieve price benchmark data
